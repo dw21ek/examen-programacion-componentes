@@ -1,0 +1,17 @@
+node_modules/
+.npm/
+.env
+.env.local
+.env.*.local
+**/dist/
+**/cordova-app/platforms/
+**/cordova-app/plugins/
+**/cordova-app/www/
+*.keystore
+*.jks
+*.idsig
+*.zip
+*.rar
+*.docx
+.DS_Store
+Thumbs.db

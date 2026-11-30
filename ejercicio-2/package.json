@@ -1,0 +1,23 @@
+{
+  "name": "ejercicio-2-formulario-firestore",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Formulario React con simple-react-validator y Firebase Firestore",
+  "author": "Edwin",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^11.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "simple-react-validator": "^1.6.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
